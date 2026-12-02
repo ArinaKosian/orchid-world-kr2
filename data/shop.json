@@ -1,0 +1,50 @@
+[
+    {
+        "id": "1",
+        "title": "Фаленопсис",
+        "vendor_code": "101",
+        "description": "Розовая орхидея с яркими цветками.",
+        "price": 2500,
+        "img": "./img/phalaenopsis.jpg"
+    },
+    {
+        "id": "2",
+        "title": "Каттлея",
+        "vendor_code": "102",
+        "description": "Белая орхидея с крупными цветками.",
+        "price": 3200,
+        "img": "./img/cattleya.jpg"
+    },
+    {
+        "id": "3",
+        "title": "Дендробиум",
+        "vendor_code": "103",
+        "description": "Орхидея для домашней коллекции.",
+        "price": 2800,
+        "img": "./img/dendrobium.jpg"
+    },
+    {
+        "id": "4",
+        "title": "Фаленопсис Premium",
+        "vendor_code": "104",
+        "description": "Фаленопсис в подарочном оформлении.",
+        "price": 4500,
+        "img": "./img/phalaenopsis.jpg"
+    },
+    {
+        "id": "5",
+        "title": "Каттлея Premium",
+        "vendor_code": "105",
+        "description": "Каттлея в подарочном оформлении.",
+        "price": 4900,
+        "img": "./img/cattleya.jpg"
+    },
+    {
+        "id": "6",
+        "title": "Дендробиум Premium",
+        "vendor_code": "106",
+        "description": "Дендробиум в подарочном оформлении.",
+        "price": 4200,
+        "img": "./img/dendrobium.jpg"
+    }
+]

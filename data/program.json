@@ -1,0 +1,33 @@
+{
+    "program": {
+        "title": "Образовательная программа «Экономика»",
+        "description": "Бакалаврская программа факультета экономических наук НИУ ВШЭ.",
+        "details": "Студенты изучают экономическую теорию, математику, финансы, эконометрику и анализ данных.",
+        "programUrl": "https://www.hse.ru/ba/economics/"
+    },
+    "people": [
+        {
+            "role": "Студент программы",
+            "name": "Косян Арина Арменовна",
+            "email": "aakosyan@edu.hse.ru",
+            "photo": "./img/arina.jpg",
+            "note": "2 курс, группа БЭК2511",
+            "kr1Url": "https://arinakosian.github.io/orchid-world/",
+            "kr2Url": "https://arinakosian.github.io/orchid-world-kr2/"
+        },
+        {
+            "role": "Академический руководитель",
+            "name": "Рожкова Ксения Викторовна",
+            "email": "krozhkova@hse.ru",
+            "photo": "./img/rozhkova.jpg",
+            "siteUrl": "https://www.hse.ru/org/persons/160993152/"
+        },
+        {
+            "role": "Менеджер программы",
+            "name": "Макарова Галина Викторовна",
+            "email": "gmakarova@hse.ru",
+            "photo": "./img/makarova.jpg",
+            "siteUrl": "https://www.hse.ru/org/persons/222819000/"
+        }
+    ]
+}
